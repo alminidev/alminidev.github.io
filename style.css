@@ -579,6 +579,19 @@ a {
   color: var(--fg-dim);
 }
 
+.work-link {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--fg);
+  margin-top: 0.4rem;
+  align-self: flex-start;
+  transition: opacity 0.2s ease;
+}
+
+.work-link:hover {
+  opacity: 0.6;
+}
+
 /* ----------------------------------------------------------------
    ABOUT
    ---------------------------------------------------------------- */
